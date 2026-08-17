@@ -1,0 +1,65 @@
+
+[1/9] cumulative regret -- bernoulli
+  eps-greedy (0.1)       regret    511.9  best-arm 91.3%  (0.5s)
+  eps-greedy (decay)     regret    252.4  best-arm 99.0%  (0.6s)
+  ETC (m=100)            regret    449.0  best-arm 100.0%  (0.3s)
+  UCB1                   regret    356.8  best-arm 94.3%  (1.2s)
+  Thompson               regret     57.1  best-arm 99.7%  (1.5s)
+  KL-UCB                 regret    100.5  best-arm 99.1%  (38.4s)
+  [plot] results/regret_bernoulli.png
+
+[1/9] cumulative regret -- gaussian
+  eps-greedy (0.1)       regret    716.5  best-arm 73.7%  (0.5s)
+  eps-greedy (decay)     regret    463.1  best-arm 79.3%  (0.6s)
+  ETC (m=100)            regret    545.3  best-arm 90.0%  (0.3s)
+  UCB1                   regret    315.6  best-arm 94.7%  (1.2s)
+  Thompson               regret    177.9  best-arm 97.9%  (1.5s)
+  [plot] results/regret_gaussian.png
+
+[3/9] confidence bounds vs observed rewards
+  [plot] results/confidence_bounds.png
+
+[4/9] adversarial setting
+  Exp3                   regret    977.8
+  UCB1                   regret    589.6
+  Thompson               regret    595.8
+  WM(eta=0.05)            regret     46.4
+  WM(eta=0.1)            regret     23.2
+  WM(eta=0.3)            regret      7.5
+  [plot] results/adversarial.png
+
+[5/9] contextual setting
+  LinUCB (a=1.0)         regret     38.0
+  LinUCB (a=0.25)        regret     82.5
+  Lin eps-greedy         regret    398.0
+  UCB1 (context-blind)   regret   3058.5
+  [plot] results/contextual.png
+
+[6/9] best-arm identification
+  SequentialHalving      accuracy 100.0%  mean samples    15,000  (0.3s)
+  LUCB                   accuracy 100.0%  mean samples     9,708  (1.7s)
+  KL-LUCB                accuracy 100.0%  mean samples     4,374  (37.5s)
+  lil'UCB                accuracy 100.0%  mean samples     8,456  (7.3s)
+  [plot] results/best_arm_identification.png
+
+[8/9] ETC exploration-budget sweep
+  m=   5  regret    222.7
+  m=  10  regret     49.1
+  m=  25  regret    113.5
+  m=  50  regret    225.1
+  m= 100  regret    449.0
+  m= 200  regret    898.0
+  m= 400  regret   1796.0
+  m= 800  regret   3592.0
+  [plot] results/etc_sweep.png
+
+[9/9] non-stationary regime
+  UCB1                   regret    393.0
+  Thompson               regret   1310.0
+  Exp3                   regret   2883.9
+  D-UCB (g=0.995)        regret   2694.6
+  D-UCB (g=0.9999)       regret    394.6
+  [plot] results/nonstationary.png
+
+[out ] results/summary.csv
+[done] total 120s
